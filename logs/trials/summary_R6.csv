@@ -1,0 +1,7 @@
+id,start_x,start_y,start_yaw_deg,arrived,ended_by,sim_time_s,stop_x,stop_y,stop_yaw_deg,dist_to_stopline_m,lateral_at_stop_m,yaw_err_deg,max_lateral_err_m,line_lost_events,led_final,mission_timeline,mission_result,cube_in_bin,cube_bin_dx_m,cube_bin_dy_m,cube_above_floor_m,cube_moved_m,note
+I-01,0.15,0.0,0.0,True,marker,37.4,1.4502,1.0914,86.1,0.1086,0.0002,-3.9,0.0053,0,blue,DRIVING@2.52 ARRIVED@20.85 LOADING@20.85 DONE@35.35,COMPLETE,True,-0.0002,-0.0003,0.0125,0.296,nominal start
+I-02,0.1,0.05,15.0,True,marker,37.4,1.4502,1.0886,87.2,0.1114,0.0002,-2.8,0.0521,0,blue,DRIVING@2.22 ARRIVED@20.92 LOADING@20.92 DONE@35.42,COMPLETE,True,0.0024,-0.0004,0.0125,0.295,"5 cm left, +15 deg"
+I-03,0.3,-0.06,-20.0,True,marker,36.4,1.4499,1.0954,86.7,0.1046,-0.0001,-3.3,0.0627,0,blue,DRIVING@2.22 ARRIVED@19.85 LOADING@19.85 DONE@34.35,COMPLETE,True,-0.0018,0.0002,0.0125,0.298,"6 cm right, -20 deg"
+I-04,0.5,-0.6,-90.0,False,marker,10.6,0.5006,-0.6016,-42.0,1.8016,-0.9494,-132.0,0.6016,1,red,,FAILED,False,-0.0747,1.8545,-0.0163,0.0,"failure handling: placed 60 cm off the track facing away -> expect search, stop, LED red"
+I-01,0.15,0.0,0.0,True,marker,64.0,1.4504,1.0982,85.6,0.1018,0.0004,-4.4,0.0053,0,blue,DRIVING@2.62 ARRIVED@20.58 LOADING@20.58 DONE@35.08,COMPLETE,True,0.0007,-0.0004,0.0125,0.301,nominal start
+I-01,0.15,0.0,0.0,False,timeout,9.8,1.3936,0.2341,63.9,0.9659,-0.0564,-26.1,0.0053,0,off,,,False,0.7053,0.0317,-0.0163,0.0,nominal start

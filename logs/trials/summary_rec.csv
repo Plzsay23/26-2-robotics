@@ -1,0 +1,7 @@
+id,start_x,start_y,start_yaw_deg,arrived,ended_by,sim_time_s,stop_x,stop_y,stop_yaw_deg,dist_to_stopline_m,lateral_at_stop_m,yaw_err_deg,max_lateral_err_m,line_lost_events,led_final,mission_timeline,mission_result,cube_in_bin,cube_bin_dx_m,cube_bin_dy_m,cube_above_floor_m,cube_moved_m,note
+REC-I-01,0.15,0.0,0.0,True,marker,36.2,1.4501,1.09,86.4,0.11,0.0001,-3.6,0.0053,0,blue,DRIVING@1.72 ARRIVED@19.78 LOADING@19.78 DONE@34.28,COMPLETE,True,0.0016,-0.0003,0.0125,0.296,nominal start
+REC-I-01,0.15,0.0,0.0,True,marker,36.5,1.4501,1.0925,86.7,0.1075,0.0001,-3.3,0.0052,0,blue,DRIVING@1.62 ARRIVED@19.92 LOADING@19.92 DONE@34.42,COMPLETE,True,-0.0012,-0.0006,0.0125,0.295,nominal start
+REC-I-01,0.15,0.0,0.0,True,marker,36.0,1.45,1.0921,87.7,0.1079,0.0,-2.3,0.0052,0,blue,DRIVING@1.62 ARRIVED@19.65 LOADING@19.65 DONE@34.15,COMPLETE,True,0.0002,0.0002,0.0125,0.296,nominal start
+REC-I-01,0.15,0.0,0.0,True,marker,36.2,1.4502,1.0891,86.7,0.1109,0.0002,-3.3,0.0053,0,blue,DRIVING@1.92 ARRIVED@19.98 LOADING@19.98 DONE@34.48,COMPLETE,True,0.0029,0.0003,0.0125,0.296,nominal start
+REC-I-01,0.15,0.0,0.0,True,marker,36.6,1.45,1.0925,86.1,0.1075,0.0,-3.9,0.0052,0,blue,DRIVING@2.02 ARRIVED@20.32 LOADING@20.32 DONE@34.82,COMPLETE,True,-0.0014,0.0002,0.0125,0.296,nominal start
+REC-I-01,0.15,0.0,0.0,True,marker,36.4,1.45,1.0877,86.2,0.1123,0.0,-3.8,0.0053,0,blue,DRIVING@1.92 ARRIVED@20.05 LOADING@20.05 DONE@34.55,COMPLETE,True,0.0038,-0.0004,0.0125,0.296,nominal start

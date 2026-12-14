@@ -1,0 +1,2 @@
+id,start_x,start_y,start_yaw_deg,arrived,ended_by,sim_time_s,stop_x,stop_y,stop_yaw_deg,dist_to_stopline_m,lateral_at_stop_m,yaw_err_deg,max_lateral_err_m,line_lost_events,led_final,mission_result,cube_in_bin,cube_bin_dx_m,cube_bin_dy_m,cube_above_floor_m,cube_moved_m,note
+T-01,0.15,0.0,0.0,False,marker,23.8,1.4501,1.099,88.8,0.101,0.0001,-1.2,0.0025,0,off,,False,-0.2095,-0.2151,-0.0163,0.0,"fake leader (sine), mux in teleop mode"

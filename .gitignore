@@ -1,0 +1,8 @@
+logs/*
+!logs/trials/
+logs/trials/*
+!logs/trials/summary_R*.csv
+__pycache__/
+*.pyc
+*.docx
+assets/SO-ARM100/
